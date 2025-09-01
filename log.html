@@ -1,0 +1,459 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> NexoTrading - Sign In</title>
+    
+    <!-- Firebase SDK imports -->
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-app.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-auth.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/8.10.0/firebase-firestore.js"></script>
+    
+   <style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #121212 0%, #000000 100%);
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 20px;
+    }
+
+    .login-container {
+        background: #1a1a1a;
+        border-radius: 20px;
+        box-shadow: 0 25px 50px rgba(0, 0, 0, 0.3);
+        overflow: hidden;
+        width: 100%;
+        max-width: 1200px;
+        min-height: 600px;
+        display: flex;
+        position: relative;
+        border: 1px solid rgba(212, 175, 55, 0.2);
+    }
+
+    .login-form {
+        flex: 1;
+        padding: 60px 50px;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        max-width: 500px;
+    }
+
+    .logo {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #d4af37 0%, #f9d423 100%);
+        border-radius: 12px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 30px;
+        position: relative;
+    }
+
+    .logo::before, .logo::after {
+        content: '';
+        border-radius: 50%;
+        position: absolute;
+    }
+
+    .logo::before {
+        width: 30px;
+        height: 30px;
+        background: #1a1a1a;
+    }
+
+    .logo::after {
+        width: 20px;
+        height: 20px;
+        background: #d4af37;
+        z-index: 1;
+    }
+
+    h1 {
+        color: #d4af37;
+        font-size: 2.5rem;
+        font-weight: 700;
+        margin-bottom: 10px;
+        letter-spacing: -0.5px;
+    }
+
+    .subtitle {
+        color: #a0a0a0;
+        font-size: 1.1rem;
+        margin-bottom: 40px;
+        line-height: 1.5;
+    }
+
+    .form-group {
+        margin-bottom: 25px;
+        position: relative;
+    }
+
+    .form-group label {
+        display: block;
+        color: #d4af37;
+        font-weight: 600;
+        margin-bottom: 8px;
+        font-size: 0.95rem;
+    }
+
+    .form-group input {
+        width: 100%;
+        padding: 16px 20px;
+        border: 2px solid #333333;
+        border-radius: 12px;
+        font-size: 1rem;
+        transition: all 0.3s ease;
+        background: #252525;
+        color: #ffffff;
+    }
+
+    .form-group input:focus {
+        outline: none;
+        border-color: #d4af37;
+        background: #1e1e1e;
+        box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.1);
+    }
+
+    .form-group input::placeholder {
+        color: #555555;
+    }
+
+    .password-toggle {
+        position: absolute;
+        right: 16px;
+        top: 38px;
+        cursor: pointer;
+        color: #555555;
+        font-size: 1.1rem;
+        user-select: none;
+    }
+
+    .password-toggle:hover {
+        color: #d4af37;
+    }
+
+    .form-actions {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+    }
+
+    .help-link {
+        color: #d4af37;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 500;
+    }
+
+    .help-link:hover {
+        text-decoration: underline;
+    }
+
+    .sign-in-btn {
+        width: 100%;
+        padding: 16px;
+        background: linear-gradient(135deg, #d4af37 0%, #f9d423 100%);
+        color: #1a1a1a;
+        border: none;
+        border-radius: 12px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-bottom: 15px;
+    }
+
+    .sign-in-btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 8px 25px rgba(212, 175, 55, 0.3);
+    }
+
+    .sign-in-btn:disabled {
+        opacity: 0.6;
+        cursor: not-allowed;
+        transform: none;
+    }
+
+    .cancel-btn {
+        width: 100%;
+        padding: 16px;
+        background: transparent;
+        color: #d4af37;
+        border: 2px solid #d4af37;
+        border-radius: 12px;
+        font-size: 1.1rem;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        margin-bottom: 25px;
+    }
+
+    .cancel-btn:hover {
+        background: rgba(212, 175, 55, 0.1);
+        transform: translateY(-2px);
+    }
+
+    .create-account {
+        text-align: center;
+        color: #a0a0a0;
+        font-size: 0.95rem;
+    }
+
+    .create-account a {
+        color: #d4af37;
+        text-decoration: none;
+        font-weight: 600;
+    }
+
+    .create-account a:hover {
+        text-decoration: underline;
+    }
+
+    .illustration {
+        flex: 1;
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 60px 40px;
+        position: relative;
+        overflow: hidden;
+        border-left: 1px solid rgba(212, 175, 55, 0.1);
+    }
+
+    .illustration-content {
+        text-align: center;
+        z-index: 2;
+    }
+
+    .brand-name {
+        font-size: 2.5rem;
+        font-weight: 800;
+        color: #d4af37;
+        margin-bottom: 20px;
+        letter-spacing: -1px;
+    }
+
+    .brand-description {
+        font-size: 1.2rem;
+        color: #a0a0a0;
+        line-height: 1.6;
+        max-width: 400px;
+        margin: 0 auto;
+    }
+
+    .floating-elements {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+    }
+
+    .floating-element {
+        position: absolute;
+        border-radius: 50%;
+        animation: float 6s ease-in-out infinite;
+    }
+
+    .floating-element:nth-child(1) {
+        width: 80px;
+        height: 80px;
+        background: rgba(212, 175, 55, 0.1);
+        top: 20%;
+        left: 10%;
+        animation-delay: 0s;
+    }
+
+    .floating-element:nth-child(2) {
+        width: 60px;
+        height: 60px;
+        background: rgba(212, 175, 55, 0.05);
+        top: 60%;
+        right: 15%;
+        animation-delay: 2s;
+    }
+
+    .floating-element:nth-child(3) {
+        width: 100px;
+        height: 100px;
+        background: rgba(212, 175, 55, 0.03);
+        bottom: 20%;
+        left: 20%;
+        animation-delay: 4s;
+    }
+
+    @keyframes float {
+        0%, 100% {
+            transform: translateY(0px);
+        }
+        50% {
+            transform: translateY(-20px);
+        }
+    }
+
+    .footer {
+        position: absolute;
+        bottom: 30px;
+        left: 50px;
+        right: 50px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        color: #555555;
+        font-size: 0.85rem;
+    }
+
+    .footer-links {
+        display: flex;
+        gap: 20px;
+    }
+
+    .footer-links a {
+        color: #555555;
+        text-decoration: none;
+    }
+
+    .footer-links a:hover {
+        color: #d4af37;
+    }
+
+    .language-selector {
+        padding: 8px 12px;
+        border: 1px solid #333333;
+        border-radius: 8px;
+        background: #252525;
+        font-size: 0.85rem;
+        color: #d4af37;
+    }
+
+    @media (max-width: 768px) {
+        .login-container {
+            flex-direction: column;
+            max-width: 400px;
+        }
+
+        .illustration {
+            min-height: 200px;
+            padding: 40px 20px;
+            border-left: none;
+            border-top: 1px solid rgba(212, 175, 55, 0.1);
+        }
+
+        .login-form {
+            padding: 40px 30px;
+        }
+
+        .brand-name {
+            font-size: 2rem;
+        }
+
+        .footer {
+            position: static;
+            margin-top: 30px;
+            flex-direction: column;
+            gap: 15px;
+            text-align: center;
+        }
+    }
+
+    .lock-image {
+        max-width: 100%;
+        max-height: 100%;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+        filter: sepia(100%) hue-rotate(10deg) saturate(500%) brightness(0.8);
+    }
+</style>
+</head>
+<body>
+    <div class="login-container">
+        <div class="login-form">
+            <div class="logo"></div>
+            <h1>Sign In</h1>
+            <p class="subtitle">Access the NexoTrading panel using your email and passcode</p>
+            <form id="loginForm">
+                <div class="form-group">
+                    <label for="email">Email or Username</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address" required>
+                    <div class="form-actions">
+                        <span></span>
+                        <a href="#" class="help-link">Need Help?</a>
+                    </div>
+                </div>
+                <div class="form-group">
+                    <label for="password">Passcode</label>
+                    <input type="password" id="password" name="password" placeholder="Enter your passcode" required>
+                    <span class="password-toggle" onclick="togglePassword()">👁️</span>
+                    <div class="form-actions">
+                        <span></span>
+                        <a href="#" class="help-link">Forgot Code?</a>
+                    </div>
+                </div>
+                <button type="submit" class="sign-in-btn">Sign In</button>
+                <button type="button" class="cancel-btn" onclick="window.location.href='index.html'">Cancel</button>
+                <div class="create-account">
+                    New on our platform? <a href="register.html">Create an account</a>
+                </div>
+            </form>
+        </div>
+        <div class="illustration">
+          
+            <div class="floating-elements">
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+                <div class="floating-element"></div>
+            </div>
+            <div class="illustration-content">
+                  <img src="./assets/images/lock2.png" alt="Lock Illustration" class="lock-image">
+                <h2 class="brand-name">NexoTrading</h2>
+                <p class="brand-description">You can start to manage your account easily with our user-friendly experience & most secured algorithm.</p>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-links">
+                <a href="#">Terms & Condition</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Help</a>
+            </div>
+            <div>
+                <select class="language-selector">
+                    <option>English</option>
+                    <option>Spanish</option>
+                    <option>French</option>
+                    <option>German</option>
+                </select>
+            </div>
+            <div>© 2025 NexoTrading. All Rights Reserved.</div>
+        </div>
+    </div>
+
+</body>
+</html>
+<script src="./log.js"></script>
+<!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/68794b2472ee811919013428/1j0csr27d';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->

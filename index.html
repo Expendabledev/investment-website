@@ -1,0 +1,959 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- 
+    - primary meta tags
+  -->
+  <title>NexoTrading</title>
+  <meta name="title" content="Adex">
+  <meta name="description" content=" Nexo Trading Platform">
+
+  <!-- 
+    - favicon
+  -->
+  <link rel="shortcut icon" href="./assets/images/nexoblack.png" type="image/svg+xml" width="50px" height="50px">
+
+  <!-- 
+    - google font link
+  -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;700&display=swap" rel="stylesheet">
+
+  <!-- 
+    - custom css link
+  -->
+  <link rel="stylesheet" href="./assets/css/style.css">
+
+  <!-- 
+    - preload images
+  -->
+  <link rel="preload" as="image" href="./assets/images/hero-bg.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-1.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-2.jpg">
+  <link rel="preload" as="image" href="./assets/images/hero-slide-3.jpg">
+
+</head>
+
+<body>
+
+  <!-- 
+    - #HEADER
+  -->
+ 
+  <header class="header" data-header>
+    <div class="container">
+
+      <a href="#" class="logo">
+        <img src="./assets/images/nexotrading.png" width="200px" height="30px" alt="Nexo Trading" class="logo-light">
+
+        <img src="./assets/images/nexotrading.png" width="200px" height="30px" alt="NexoTrading" class="logo-dark">
+      </a>
+
+      <nav class="navbar" data-navbar>
+
+        <div class="navbar-top">
+          <a href="./index.html" class="logo">
+            <img src="./assets/images/nexotrading.png" width="74" height="" alt="Nexo Trading">
+          </a>
+
+          <button class="nav-close-btn" aria-label="close menu" data-nav-toggler>
+            <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+          </button>
+        </div>
+
+        <ul class="navbar-list">
+
+          <li>
+            <a href="#" class="navbar-link">Home</a>
+          </li>
+
+          <li>
+            <a href="#" class="navbar-link">About</a>
+          </li>
+          <li>
+            <a href="#" class="navbar-link">Contact Us  </a>
+          </li>
+
+          <li>
+            <a href="#" class="navbar-link">Why Choose Us </a>
+          </li>
+
+          <li>
+            <a href="#" class="navbar-link">Testimonials</a>
+          </li>
+          <li> 
+            <a href="log.html" class="navbar-link"  id="btn btn-primary"">Login</a></li>
+          <li> 
+             <a href="./register.html" class="navbar-link" id="btn btn-primary">Register</a>
+          </li>
+        </ul>
+
+
+
+         
+        
+        <div class="wrapper">
+          <a href="mailto:info@email.com" class="contact-link">info@email.com</a>
+
+          <a href="tel:13852387797" class="contact-link">+1(385)2387797</a>
+        </div>
+
+        <ul class="social-list">
+
+          
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+         
+
+         
+
+         
+
+        </ul>
+
+      </nav>
+
+      <a href="./register.html" class="btn btn-primary">Register</a>
+      <a href="log.html" class="btn btn-primary">Log-In</a>
+
+      <button class="nav-open-btn" aria-label="open menu" data-nav-toggler>
+        <ion-icon name="menu-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <div class="overlay" data-nav-toggler data-overlay></div>
+
+    </div>
+  </header>
+
+
+
+
+
+  <main>
+    <article>
+
+      <!-- 
+        - #HERO
+      -->
+
+      <section class="section hero has-bg-image" aria-label="home"
+        style="background-image: url('./assets/images/investbg.avif')">
+        <div class="container">
+
+          <div class="hero-content">
+
+            <h1 class="h1 hero-title">Your Comprehensive Crypto Investment Hub: Effortlessly Buy, Sell, Trade, Hold, and Earn Across a Wide Array of Cryptocurrencies.</h1>
+
+            <p class="hero-text">
+              Efficiently manage, expand, and diversify your cryptocurrency portfolio—all from a single platform.
+            </p>
+
+            <div class="btn-wrapper">
+
+              <a href="./register.html" class="btn btn-primary">Invest Now</a>
+
+              
+
+            </div>
+
+          </div>
+
+          <div class="hero-slider" data-slider>
+
+            <div class="slider-inner">
+              <ul class="slider-container" data-slider-container>
+
+                <li class="slider-item">
+
+                  <figure class="img-holder" style="--width: 575; --height: 550;">
+                    <img src="./assets/images/fin.avif" width="575" height="550" alt="" class="img-cover">
+                  </figure>
+
+                </li>
+
+                <li class="slider-item">
+
+                  <div class="hero-card">
+                    <figure class="img-holder" style="--width: 575; --height: 550;">
+                      <img src="./assets/images/chartinv.webp" width="575" height="550" alt="hero banner"
+                        class="img-cover">
+                    </figure>
+
+                    <button class="play-btn" aria-label="play adex intro">
+                      <ion-icon name="play" aria-hidden="true"></ion-icon>
+                    </button>
+                  </div>
+
+                </li>
+
+                <li class="slider-item">
+
+                  <figure class="img-holder" style="--width: 575; --height: 550;">
+                    <img src="./assets/images/hero-slide-3.jpg" width="575" height="550" alt="" class="img-cover">
+                  </figure>
+
+                </li>
+
+              </ul>
+            </div>
+
+            <button class="slider-btn prev" aria-label="slide to previous" data-slider-prev>
+              <ion-icon name="arrow-back"></ion-icon>
+            </button>
+
+            <button class="slider-btn next" aria-label="slide to next" data-slider-next>
+              <ion-icon name="arrow-forward"></ion-icon>
+            </button>
+
+          </div>
+
+        </div>
+      </section>
+      <div class="marq-bar">
+        <script src="https://widgets.coingecko.com/coingecko-coin-price-marquee-widget.js"></script>
+<coingecko-coin-price-marquee-widget 
+  coin-ids="bitcoin,ethereum,dogecoin,ripple,litecoin,solana,polkadot,cardano,shiba-inu,chainlink" 
+  currency="usd" 
+  background-color="hsla(0, 0%, 0%, 0.8)" 
+  locale="en" 
+  font-color="#d4af37"
+  transparent="false">
+</coingecko-coin-price-marquee-widget>
+    </div>
+    </div>
+
+
+
+
+
+      <!-- 
+        - #SERVICE
+      -->
+      <section class="section service" aria-labelledby="service-label">
+        <div class="container">
+      
+          <p class="section-subtitle" id="service-label">What We Do?</p>
+      
+          <h2 class="h2 section-title">
+            Our services are specifically designed to meet your cryptocurrency investment needs.
+          </h2>
+      
+          <ul class="grid-list">
+      
+            <li>
+              <div class="service-card">
+      
+                <div class="card-icon">
+                  <ion-icon name="call-outline" aria-hidden="true"></ion-icon>
+                </div>
+      
+                <h3 class="h4 card-title">24/7 Support</h3>
+      
+                <p class="card-text">
+                  Our dedicated support team is available around the clock to assist with your cryptocurrency investments.
+                </p>
+      
+                <a href="#" class="btn-text">
+                  <span class="span">Learn More</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+      
+              </div>
+            </li>
+      
+            <li>
+              <div class="service-card">
+      
+                <div class="card-icon">
+                  <ion-icon name="shield-checkmark-outline" aria-hidden="true"></ion-icon>
+                </div>
+      
+                <h3 class="h4 card-title">Secure Transactions</h3>
+      
+                <p class="card-text">
+                  We ensure all transactions are safe and secure, utilizing robust encryption and security protocols.
+                </p>
+      
+                <a href="#" class="btn-text">
+                  <span class="span">Learn More</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+      
+              </div>
+            </li>
+      
+            <li>
+              <div class="service-card">
+      
+                <div class="card-icon">
+                  <ion-icon name="cloud-download-outline" aria-hidden="true"></ion-icon>
+                </div>
+      
+                <h3 class="h4 card-title">Real-Time Market Data</h3>
+      
+                <p class="card-text">
+                  Stay updated with real-time market data to make informed investment decisions in the cryptocurrency space.
+                </p>
+      
+                <a href="#" class="btn-text">
+                  <span class="span">Learn More</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+      
+              </div>
+            </li>
+      
+            <li>
+              <div class="service-card">
+      
+                <div class="card-icon">
+                  <ion-icon name="pie-chart-outline" aria-hidden="true"></ion-icon>
+                </div>
+      
+                <h3 class="h4 card-title">Market Analysis</h3>
+      
+                <p class="card-text">
+                  Comprehensive market analysis to help you identify trends and optimize your investment strategies.
+                </p>
+      
+                <a href="#" class="btn-text">
+                  <span class="span">Learn More</span>
+                  <ion-icon name="arrow-forward-outline" aria-hidden="true"></ion-icon>
+                </a>
+      
+              </div>
+            </li>
+      
+          </ul>
+      
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #ABOUT
+      -->
+      <section class="about" aria-labelledby="about-label">
+        <div class="container">
+      
+          <figure class="about-banner">
+            <img src="./assets/images/about-banner.png" width="800" height="580" loading="lazy" alt="about banner"
+              class="w-100">
+          </figure>
+      
+          <div class="about-content">
+      
+            <p class="section-subtitle" id="about-label">Why Choose Us?</p>
+      
+            <h2 class="h2 section-title">
+              We bring solutions to make life easier for our clients.
+            </h2>
+      
+            <ul>
+      
+              <li class="about-item">
+                <div class="accordion-card expanded" data-accordion>
+      
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <span class="span h5">Expertise and Experience</span>
+                    </button>
+                  </h3>
+      
+                  <p class="accordion-content">
+                    Our team is composed of seasoned professionals with extensive experience in finance and cryptocurrency markets. We use our knowledge to guide your investments effectively.
+                  </p>
+      
+                </div>
+              </li>
+      
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+      
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <span class="span h5">In-Depth Research and Analysis</span>
+                    </button>
+                  </h3>
+      
+                  <p class="accordion-content">
+                    We conduct thorough market research and provide you with valuable insights, ensuring that you make informed investment decisions that align with your financial goals.
+                  </p>
+      
+                </div>
+              </li>
+      
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+      
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <span class="span h5">Diverse Investment Opportunities</span>
+                    </button>
+                  </h3>
+      
+                  <p class="accordion-content">
+                    We offer a range of investment options, from established cryptocurrencies to emerging markets, allowing you to diversify your portfolio effectively.
+                  </p>
+      
+                </div>
+              </li>
+      
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+      
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <span class="span h5">Security and Trust</span>
+                    </button>
+                  </h3>
+      
+                  <p class="accordion-content">
+                    We prioritize the security of your investments with state-of-the-art safeguarding measures, ensuring your assets are protected at all times.
+                  </p>
+      
+                </div>
+              </li>
+      
+              <li class="about-item">
+                <div class="accordion-card" data-accordion>
+      
+                  <h3 class="card-title">
+                    <button class="accordion-btn" data-accordion-btn>
+                      <ion-icon name="chevron-down-outline" aria-hidden="true" class="down"></ion-icon>
+                      <span class="span h5">Quality Returns on Investment</span>
+                    </button>
+                  </h3>
+      
+                  <p class="accordion-content">
+                    When you choose us, you can expect quality returns on your investments. We dedicate ourselves to ensuring that your financial growth is our top priority.
+                  </p>
+      
+                </div>
+              </li>
+      
+            </ul>
+      
+          </div>
+      
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #FEATURE
+      -->
+
+      <section class="section feature" aria-labelledby="feature-label">
+        <div class="container">
+      
+          <figure class="feature-banner">
+            <img src="./assets/images/feature-banner.png" width="800" height="531" loading="lazy" alt="feature banner"
+              class="w-100">
+          </figure>
+      
+          <div class="feature-content">
+      
+            <p class="section-subtitle" id="feature-label">Our Solutions</p>
+      
+            <h2 class="h2 section-title">
+              We make your spending stress-free for you to have the perfect control.
+            </h2>
+      
+            <p class="section-text">
+              At our investment firm, we offer a range of tailored investment plans designed to maximize your returns over a short period. Explore our various investment plans below, each optimized for 7-day returns:
+            </p>
+      
+            <ul class="feature-list">
+      
+              <li>
+                <div class="feature-card">
+      
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+      
+                  <span class="span">
+                    <strong>Platinum Plan:</strong> Enjoy premium returns of <strong>100%</strong> in just 24hrs with exclusive market insights and priority support.with the least investment $30,000
+                  </span>
+      
+                </div>
+              </li>
+      
+              <li>
+                <div class="feature-card">
+      
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+      
+                  <span class="span">
+                    <strong>Gold Plan:</strong> Achieve remarkable returns of <strong>75%</strong> in 24hrs, with a balanced approach to risk and growth.with the least investment $15,000
+                  </span>
+      
+                </div>
+              </li>
+      
+              <li>
+                <div class="feature-card">
+      
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+      
+                  <span class="span">
+                    <strong>Diamond Plan:</strong> Benefit from a solid <strong>50%</strong> return in just 24hrs, focusing on steady growth through diversified assets.with the least investment $5000
+                  </span>
+      
+                </div>
+              </li>
+      
+              <li>
+                <div class="feature-card">
+      
+                  <div class="card-icon">
+                    <ion-icon name="checkmark" aria-hidden="true"></ion-icon>
+                  </div>
+      
+                  <span class="span">
+                    <strong>Bronze Plan:</strong> Start your investment journey with an attractive <strong>35%</strong> return in 24hrs, ideal for beginner investors. with the least investment $1000
+                  </span>
+      
+                </div>
+              </li>
+      
+            </ul>
+      
+          </div>
+      
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #STATS
+      -->
+      <section class="stats" aria-label="our stats">
+        <div class="container">
+      
+          <ul class="stats-card has-bg-image" style="background-image: url('./assets/images/investbg.avif')">
+      
+            <li>
+              <p class="card-text">
+                <span class="h1">10,250</span>
+                <span class="span">Investment Projects Managed</span>
+              </p>
+            </li>
+      
+            <li>
+              <p class="card-text">
+                <span class="h1">5,783</span>
+                <span class="span">Satisfied Investors</span>
+              </p>
+            </li>
+      
+            <li>
+              <p class="card-text">
+                <span class="h1">320</span>
+                <span class="span">Financial Experts</span>
+              </p>
+            </li>
+      
+            <li>
+              <p class="card-text">
+                <span class="h1">150+</span>
+                <span class="span">Awards and Recognitions</span>
+              </p>
+            </li>
+      
+          </ul>
+      
+        </div>
+      </section>
+
+
+
+
+
+      <!-- 
+        - #PROJECT
+      -->
+
+      <section class="section project" aria-labelledby="project-label">
+        <div class="container">
+
+          <section class="section project" aria-labelledby="project-label">
+            <div class="container">
+          
+              <p class="section-subtitle" id="project-label">Our Plans</p>
+          
+              <h2 class="h2 section-title">
+                Check out some of our awesome investment plans with creative ideas and great design.
+              </h2>
+          
+              <ul class="grid-list">
+          
+                <li>
+                  <div class="project-card">
+          
+                    <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                      <img src="./assets/images/platinum.png" width="560" height="350" loading="lazy" 
+                        alt="Platinum Investment Plan" class="img-cover">
+                    </figure>
+          
+                    <div class="card-content">
+          
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Platinum Plan</a>
+                      </h3>
+          
+                      <p class="card-text">
+                        Enjoy premium returns of <strong>65%</strong> in just 24hrs days with exclusive market insights and priority support. with the least investment of $30,000
+                      </p>
+          
+                      <ul class="card-meta-list">
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+                          <time class="meta-text" datetime="2022-01-01">Available Now</time>
+                        </li>
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                          <span class="meta-text">Investment Plan</span>
+                        </li>
+          
+                      </ul>
+          
+                    </div>
+          
+                  </div>
+                </li>
+          
+                <li>
+                  <div class="project-card">
+          
+                    <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                      <img src="./assets/images/a_luxurious_gold_l_image.png" width="560" height="350" loading="lazy" 
+                        alt="Gold Investment Plan" class="img-cover">
+                    </figure>
+          
+                    <div class="card-content">
+          
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Gold Plan</a>
+                      </h3>
+          
+                      <p class="card-text">
+                        Achieve remarkable returns of <strong>75%</strong> in 24hrs, with a balanced approach to risk and growth. with the least investment of $15,000
+                      </p>
+          
+                      <ul class="card-meta-list">
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+                          <time class="meta-text" datetime="2022-01-01">Available Now</time>
+                        </li>
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                          <span class="meta-text">Investment Plan</span>
+                        </li>
+          
+                      </ul>
+          
+                    </div>
+          
+                  </div>
+                </li>
+          
+                <li>
+                  <div class="project-card">
+          
+                    <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                      <img src="./assets/images/diamond.png" width="560" height="350" loading="lazy" 
+                        alt="Diamond Investment Plan" class="img-cover">
+                    </figure>
+          
+                    <div class="card-content">
+          
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Diamond Plan</a>
+                      </h3>
+          
+                      <p class="card-text">
+                        Benefit from a solid <strong>50%</strong> return in just 24hrs, focusing on steady growth through diversified assets. with the least investment $5000
+                      </p>
+          
+                      <ul class="card-meta-list">
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+                          <time class="meta-text" datetime="2022-01-01">Available Now</time>
+                        </li>
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                          <span class="meta-text">Investment Plan</span>
+                        </li>
+          
+                      </ul>
+          
+                    </div>
+          
+                  </div>
+                </li>
+                <li>
+                  <div class="project-card">
+          
+                    <figure class="card-banner img-holder" style="--width: 560; --height: 350;">
+                      <img src="./assets/images/bronze.png" width="560" height="350" loading="lazy" 
+                        alt="Bronze Investment Plan" class="img-cover">
+                    </figure>
+          
+                    <div class="card-content">
+          
+                      <h3 class="h3">
+                        <a href="#" class="card-title">Bronze Plan</a>
+                      </h3>
+          
+                      <p class="card-text">
+                        Benefit from a solid <strong>35%</strong> return in just 24hrs, focusing on steady growth through diversified assets. with the least investment $1000    
+                      </p>
+          
+                      <ul class="card-meta-list">
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="calendar-outline" aria-hidden="true"></ion-icon>
+                          <time class="meta-text" datetime="2022-01-01">Available Now</time>
+                        </li>
+          
+                        <li class="card-meta-item">
+                          <ion-icon name="document-text-outline" aria-hidden="true"></ion-icon>
+                          <span class="meta-text">Investment Plan</span>
+                        </li>
+          
+                      </ul>
+          
+                    </div>
+          
+                  </div>
+                </li>
+          
+                
+
+          
+
+           
+                 
+
+          </ul>
+
+        </div>
+      </section>
+
+
+
+
+  
+      <!-- 
+        - #CTA
+      -->
+
+      <section class="cta" aria-label="call to action">
+        <div class="container"  style="background-image: url('./assets/images/investbg.avif')">
+
+          <h2 class="h2 section-title">
+            Join our community by using our services and grow your business.
+          </h2>
+
+          <a href="./register.html" class="btn btn-primary">Try it For Free</a>
+
+        </div>
+      </section>
+
+    </article>
+  </main>
+
+
+
+
+
+  <!-- 
+    - #FOOTER
+  -->
+
+  <footer class="footer"  style="background-image: url('./assets/images/investbg.avif')">
+    <div class="container grid-list">
+
+      <div class="footer-brand">
+
+        <a href="#" class="logo">
+          <img src="./assets/images/nexotrading.png" width="200px" height="90px" alt="Adex home">
+        </a>
+
+        <p class="footer-text">
+          &copy; 2025 NexoTrading. <br> All rights reserved.
+        </p>
+
+        <ul class="social-list">
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-facebook"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-twitter"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-dribbble"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-instagram"></ion-icon>
+            </a>
+          </li>
+
+          <li>
+            <a href="#" class="social-link">
+              <ion-icon name="logo-youtube"></ion-icon>
+            </a>
+          </li>
+
+        </ul>
+
+      </div>
+
+      <ul class="footer-list">
+
+        <li>
+          <p class="h4 footer-list-title">Get in Touch</p>
+        </li>
+
+        <li>
+          <address class="footer-text">
+            Moonshine St. 14/05 Light City, London, United Kingdom
+          </address>
+        </li>
+
+        <li>
+          <a href="mailto:info@email.com" class="footer-link">info@email.com</a>
+        </li>
+
+        <li>
+          <a href="tel:001234567890" class="footer-link">00 (123) 456 78 90</a>
+        </li>
+
+      </ul>
+
+      <ul class="footer-list">
+
+        <li>
+          <p class="h4 footer-list-title">Learn More</p>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">About Us</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Our Story</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Projects</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Terms of Use</a>
+        </li>
+
+        <li>
+          <a href="#" class="footer-link">Privacy Policy</a>
+        </li>
+
+      </ul>
+
+      <div class="footer-list">
+
+        <p class="h4 footer-list-title">Our Newsletter</p>
+
+        <p class="footer-text">
+          Subscribe to our newsletter to get our news & deals delivered to you.
+        </p>
+
+        <form action="" class="input-wrapper">
+          <input type="email" name="email_address" placeholder="Email Address" required class="input-field">
+
+          <button type="submit" class="submit-btn">Join</button>
+        </form>
+
+      </div>
+
+    </div>
+  </footer>
+
+
+
+
+
+  <!-- 
+    - custom js link
+  -->
+  <script src="./assets/js/script.js"></script>
+
+  <!-- 
+    - ionicon
+  -->
+  <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+  <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+  <!--Start of Tawk.to Script-->
+<script type="text/javascript">
+var Tawk_API=Tawk_API||{}, Tawk_LoadStart=new Date();
+(function(){
+var s1=document.createElement("script"),s0=document.getElementsByTagName("script")[0];
+s1.async=true;
+s1.src='https://embed.tawk.to/68794b2472ee811919013428/1j0csr27d';
+s1.charset='UTF-8';
+s1.setAttribute('crossorigin','*');
+s0.parentNode.insertBefore(s1,s0);
+})();
+</script>
+<!--End of Tawk.to Script-->
+  
+
+</body>
+
+</html>
